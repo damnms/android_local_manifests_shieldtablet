@@ -29,6 +29,7 @@ system_server).
 | `hardware/interfaces` | [damnms/android_hardware_interfaces](https://github.com/damnms/android_hardware_interfaces) | `lineage-20.0-shieldtablet` |
 | `packages/apps/Jelly` | [damnms/android_packages_apps_Jelly](https://github.com/damnms/android_packages_apps_Jelly) | `lineage-20.0-shieldtablet` |
 | `system/memory/lmkd` | [damnms/android_system_memory_lmkd](https://github.com/damnms/android_system_memory_lmkd) | `lineage-20.0-shieldtablet` |
+| `packages/modules/Bluetooth` | [damnms/android_packages_modules_Bluetooth](https://github.com/damnms/android_packages_modules_Bluetooth) | `lineage-20.0-shieldtablet` |
 | `packages/modules/Wifi` | [damnms/android_packages_modules_Wifi](https://github.com/damnms/android_packages_modules_Wifi) | `lineage-20.0-shieldtablet` |
 | `frameworks/opt/net/wifi` | [damnms/android_frameworks_opt_net_wifi](https://github.com/damnms/android_frameworks_opt_net_wifi) | `lineage-20.0-shieldtablet` |
 | `hardware/nvidia/*` | LineageOS, unchanged | `lineage-20.0` |

@@ -12,6 +12,7 @@
   <remove-project name="LineageOS/android_hardware_interfaces" />
   <remove-project name="LineageOS/android_packages_apps_Jelly" />
   <remove-project name="LineageOS/android_system_memory_lmkd" />
+  <remove-project name="LineageOS/android_packages_modules_Bluetooth" />
   <remove-project name="LineageOS/android_packages_modules_Wifi" />
   <remove-project name="platform/frameworks/opt/net/wifi" />
 
@@ -21,6 +22,7 @@
   <project path="hardware/interfaces" name="damnms/android_hardware_interfaces" remote="github" revision="lineage-20.0-shieldtablet" groups="pdk" />
   <project path="packages/apps/Jelly" name="damnms/android_packages_apps_Jelly" remote="github" revision="lineage-20.0-shieldtablet" />
   <project path="system/memory/lmkd" name="damnms/android_system_memory_lmkd" remote="github" revision="lineage-20.0-shieldtablet" groups="pdk" />
+  <project path="packages/modules/Bluetooth" name="damnms/android_packages_modules_Bluetooth" remote="github" revision="lineage-20.0-shieldtablet" groups="pdk" />
   <project path="packages/modules/Wifi" name="damnms/android_packages_modules_Wifi" remote="github" revision="lineage-20.0-shieldtablet" groups="pdk-cw-fs,pdk-fs" />
   <project path="frameworks/opt/net/wifi" name="damnms/android_frameworks_opt_net_wifi" remote="github" revision="lineage-20.0-shieldtablet" groups="pdk" />
 
